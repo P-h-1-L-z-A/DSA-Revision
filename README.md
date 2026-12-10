@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0168-excel-sheet-column-title](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0205-isomorphic-strings/) | Easy |
+| [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
 | [0306-additive-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0306-additive-number/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
 ## Dynamic Programming
@@ -34,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -271,4 +273,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
 <!---LeetCode Topics End-->
