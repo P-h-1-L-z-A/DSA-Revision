@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
 | [0306-additive-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0306-additive-number/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0318-maximum-product-of-word-lengths](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0239-sliding-window-maximum](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0318-maximum-product-of-word-lengths](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0190-reverse-bits](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0191-number-of-1-bits/) | Easy |
 | [0201-bitwise-and-of-numbers-range](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
+| [0318-maximum-product-of-word-lengths](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
