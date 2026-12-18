@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0119-pascals-triangle-ii](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0174-dungeon-game](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0174-dungeon-game/) | Hard |
 | [0198-house-robber](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0198-house-robber/) | Medium |
+| [0221-maximal-square](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0221-maximal-square/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,6 +58,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0218-the-skyline-problem](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0218-the-skyline-problem/) | Hard |
 | [0219-contains-duplicate-ii](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0220-contains-duplicate-iii](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0221-maximal-square](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0221-maximal-square/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0303-range-sum-query-immutable/) | Easy |
@@ -223,6 +225,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0174-dungeon-game](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0174-dungeon-game/) | Hard |
 | [0200-number-of-islands](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0200-number-of-islands/) | Medium |
+| [0221-maximal-square](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0221-maximal-square/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
