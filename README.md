@@ -104,6 +104,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0190-reverse-bits](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0191-number-of-1-bits/) | Easy |
 | [0201-bitwise-and-of-numbers-range](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0318-maximum-product-of-word-lengths](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -127,16 +128,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
