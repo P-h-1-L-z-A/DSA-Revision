@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0027-remove-element/) | Easy |
 | [0125-valid-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0125-valid-palindrome/) | Easy |
 | [0202-happy-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0202-happy-number/) | Easy |
+| [0321-create-maximum-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0321-create-maximum-number/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0303-range-sum-query-immutable](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0318-maximum-product-of-word-lengths](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
+| [0321-create-maximum-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0321-create-maximum-number/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -294,14 +296,17 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0321-create-maximum-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0321-create-maximum-number/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0321-create-maximum-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0321-create-maximum-number/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0321-create-maximum-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0321-create-maximum-number/) | Hard |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
