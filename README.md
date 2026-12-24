@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0171-excel-sheet-column-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0205-isomorphic-strings](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0205-isomorphic-strings/) | Easy |
 | [0214-shortest-palindrome](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0214-shortest-palindrome/) | Hard |
+| [0224-basic-calculator](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0224-basic-calculator/) | Hard |
 | [0306-additive-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0306-additive-number/) | Medium |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0318-maximum-product-of-word-lengths](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
@@ -88,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0021-merge-two-sorted-lists](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0206-reverse-linked-list/) | Easy |
+| [0224-basic-calculator](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0224-basic-calculator/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0204-count-primes/) | Medium |
 | [0223-rectangle-area](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0223-rectangle-area/) | Medium |
+| [0224-basic-calculator](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0224-basic-calculator/) | Hard |
 | [0292-nim-game](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0319-bulb-switcher/) | Medium |
 ## Bit Manipulation
@@ -295,6 +298,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0224-basic-calculator](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0224-basic-calculator/) | Hard |
 | [0316-remove-duplicate-letters](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0321-create-maximum-number](https://github.com/P-h-1-L-z-A/DSA-Revision/tree/main/0321-create-maximum-number/) | Hard |
 ## Greedy
